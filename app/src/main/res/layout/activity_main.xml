@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="12dp">
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:background="#222222"
+        android:gravity="end"
+        android:inputType="numberDecimal|numberSigned"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="16dp"/>
+
+    <GridLayout
+        android:id="@+id/gridButtons"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:rowCount="6"
+        android:columnCount="4"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true"
+        app:layout_constraintTop_toBottomOf="@id/editText"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Number Buttons -->
+        <Button android:id="@+id/bt7" style="@style/CalcNumberButton" android:text="7"/>
+        <Button android:id="@+id/bt8" style="@style/CalcNumberButton" android:text="8"/>
+        <Button android:id="@+id/bt9" style="@style/CalcNumberButton" android:text="9"/>
+        <Button android:id="@+id/btdiv" style="@style/CalcOperatorButton" android:text="÷"/>
+
+        <Button android:id="@+id/bt4" style="@style/CalcNumberButton" android:text="4"/>
+        <Button android:id="@+id/bt5" style="@style/CalcNumberButton" android:text="5"/>
+        <Button android:id="@+id/bt6" style="@style/CalcNumberButton" android:text="6"/>
+        <Button android:id="@+id/btmul" style="@style/CalcOperatorButton" android:text="×"/>
+
+        <Button android:id="@+id/bt1" style="@style/CalcNumberButton" android:text="1"/>
+        <Button android:id="@+id/bt2" style="@style/CalcNumberButton" android:text="2"/>
+        <Button android:id="@+id/bt3" style="@style/CalcNumberButton" android:text="3"/>
+        <Button android:id="@+id/btminus" style="@style/CalcOperatorButton" android:text="−"/>
+
+        <Button android:id="@+id/btclear" style="@style/CalcFunctionButton" android:text="C"/>
+        <Button android:id="@+id/bt0" style="@style/CalcNumberButton" android:text="0"/>
+        <Button android:id="@+id/btequal" style="@style/CalcOperatorButton" android:text="="/>
+        <Button android:id="@+id/btadd" style="@style/CalcOperatorButton" android:text="+"/>
+
+        <!-- Scientific Function Buttons -->
+        <Button android:id="@+id/btsin" style="@style/CalcFunctionButton" android:text="sin"/>
+        <Button android:id="@+id/btcos" style="@style/CalcFunctionButton" android:text="cos"/>
+        <Button android:id="@+id/bttan" style="@style/CalcFunctionButton" android:text="tan"/>
+        <Button android:id="@+id/btsqrt" style="@style/CalcFunctionButton" android:text="√"/>
+
+        <Button android:id="@+id/btlog" style="@style/CalcFunctionButton" android:text="log"/>
+        <Button android:id="@+id/btln" style="@style/CalcFunctionButton" android:text="ln"/>
+        <Button android:id="@+id/btpow" style="@style/CalcFunctionButton" android:text="x²"/>
+        <Button android:id="@+id/btfact" style="@style/CalcFunctionButton" android:text="n!"/>
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
